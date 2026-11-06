@@ -275,19 +275,20 @@
           <path d="M12 9v4M12 17h.01"/>
           <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"/>
         </svg>
-        Ce que ce chiffrement signifie et ne signifie pas
+        Qui peut voir vos messages
       </div>
       <p>
         Le contenu des messages n'est <strong>jamais stocké en clair</strong>
         dans notre base de données et ne circule jamais non chiffré sur le
-        réseau. Cependant, <strong>les clés de chiffrement sont gérées par Sigo
-        App</strong>, et non par votre appareil. Il ne s'agit pas d'un
-        chiffrement de bout en bout : techniquement, Sigo App peut déchiffrer le
-        contenu d'un message, et ne le fera que dans les cas prévus à la
-        <a href="#comparticion">section 8</a> (réquisition d'une autorité
-        compétente ou enquête sur un abus signalé). Nous vous le disons
-        clairement afin que vous puissiez décider, en connaissance de cause, ce
-        que vous partagez par ce canal.
+        réseau. L'ensemble du personnel de Sigo App et de ses prestataires est
+        soumis à des <strong>accords de confidentialité</strong> et
+        <strong>n'est pas autorisé à accéder au contenu de vos
+        communications</strong>. L'accès aux systèmes est restreint et
+        journalisé. Nous ne communiquerions des informations que dans les cas
+        prévus à la <a href="#comparticion">section 8</a>, comme une
+        réquisition valable d'une autorité compétente. Ce chiffrement protège
+        vos données sur nos serveurs et sur le réseau ; il ne s'agit pas d'un
+        chiffrement de bout en bout.
       </p>
     </div>
 
@@ -367,7 +368,7 @@
           <tr>
             <td>Assistant virtuel « Täbu »</td>
             <td>Le texte de votre requête</td>
-            <td>Google (Gemini), via nos serveurs</td>
+            <td>Un prestataire d'intelligence artificielle, via nos serveurs</td>
             <td>L'historique est conservé dans votre compte jusqu'à ce que vous l'effaciez</td>
           </tr>
           <tr>
@@ -422,7 +423,7 @@
     <h2 id="proveedores">4. Prestataires et tiers</h2>
 
     <p>
-      Pour fournir les Services, nous faisons appel aux prestataires suivants,
+      Pour fournir les Services, nous faisons appel aux catégories de prestataires suivantes,
       qui agissent en qualité de <strong>sous-traitants</strong> et ne peuvent
       traiter vos données que sur nos instructions :
     </p>
@@ -431,21 +432,21 @@
       <table>
         <thead>
           <tr>
-            <th scope="col">Prestataire</th>
+            <th scope="col">Type de prestataire</th>
             <th scope="col">Fonction</th>
             <th scope="col">Données auxquelles il accède</th>
           </tr>
         </thead>
         <tbody>
-          <tr><td><strong>Google Firebase</strong></td><td>Notifications push, authentification</td><td>Jeton d'appareil, identifiant d'utilisateur</td></tr>
-          <tr><td><strong>Google (Gemini)</strong></td><td>Assistant virtuel</td><td>Texte des requêtes envoyées à l'assistant</td></tr>
-          <tr><td><strong>Google (Speech-to-Text)</strong></td><td>Transcription vocale</td><td>Audio que vous envoyez à transcrire</td></tr>
-          <tr><td><strong>LiveKit</strong></td><td>Infrastructure d'appels et de visioconférence</td><td>Métadonnées de signalisation ; <strong>n'accède pas au contenu</strong>, qui circule chiffré en transit (WebRTC/DTLS-SRTP)</td></tr>
-          <tr><td><strong>Backblaze B2</strong></td><td>Stockage des fichiers multimédias</td><td>Fichiers que vous envoyez ou publiez</td></tr>
-          <tr><td><strong>Twilio</strong></td><td>Envoi de SMS de vérification</td><td>Numéro de téléphone</td></tr>
-          <tr><td><strong>Brevo</strong></td><td>Envoi d'e-mails transactionnels</td><td>Adresse e-mail</td></tr>
-          <tr><td><strong>Meta (Facebook Login)</strong></td><td>Connexion (facultative)</td><td>Identifiant, nom, e-mail et photo, si vous l'autorisez</td></tr>
-          <tr><td><strong>Fournisseur d'infrastructure cloud</strong></td><td>Hébergement des serveurs et de la base de données</td><td>Toutes les informations hébergées, sous forme chiffrée</td></tr>
+          <tr><td><strong>Services de notifications et d'authentification</strong></td><td>Notifications push, authentification</td><td>Jeton d'appareil, identifiant d'utilisateur</td></tr>
+          <tr><td><strong>Prestataires d'intelligence artificielle</strong></td><td>Assistant virtuel</td><td>Texte des requêtes envoyées à l'assistant</td></tr>
+          <tr><td><strong>Services de reconnaissance vocale</strong></td><td>Transcription vocale</td><td>Audio que vous envoyez à transcrire</td></tr>
+          <tr><td><strong>Infrastructure de communications en temps réel</strong></td><td>Appels et visioconférences</td><td>Métadonnées de signalisation ; <strong>n'accède pas au contenu</strong>, qui circule chiffré en transit (WebRTC/DTLS-SRTP)</td></tr>
+          <tr><td><strong>Stockage cloud</strong></td><td>Stockage des fichiers multimédias</td><td>Fichiers que vous envoyez ou publiez</td></tr>
+          <tr><td><strong>Services d'envoi de SMS</strong></td><td>Envoi de SMS de vérification</td><td>Numéro de téléphone</td></tr>
+          <tr><td><strong>Services d'e-mail transactionnel</strong></td><td>Envoi d'e-mails de vérification et d'avis</td><td>Adresse e-mail</td></tr>
+          <tr><td><strong>Fournisseurs de connexion (Google, Facebook)</strong></td><td>Connexion (facultative)</td><td>Identifiant, nom, e-mail et photo, si vous l'autorisez</td></tr>
+          <tr><td><strong>Infrastructure cloud</strong></td><td>Hébergement des serveurs et de la base de données</td><td>Toutes les informations hébergées, sous forme chiffrée</td></tr>
         </tbody>
       </table>
     </div>

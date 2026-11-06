@@ -275,19 +275,19 @@
           <path d="M12 9v4M12 17h.01"/>
           <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"/>
         </svg>
-        Qué significa y qué no significa este cifrado
+        Quién puede ver tus mensajes
       </div>
       <p>
         El contenido de los mensajes <strong>nunca se guarda en texto plano</strong>
-        en nuestra base de datos y nunca viaja sin cifrar por la red. Sin
-        embargo, <strong>las claves de cifrado son gestionadas por Sigo App</strong>,
-        no por tu dispositivo. Esto no es cifrado de extremo a extremo:
-        técnicamente Sigo App puede descifrar el contenido de un mensaje, y lo
-        hará únicamente en los supuestos de la
-        <a href="#comparticion">sección 8</a> (requerimiento de autoridad
-        competente, o investigación de un abuso reportado). Te lo decimos con
-        claridad para que puedas decidir con información qué compartís por este
-        canal.
+        en nuestra base de datos y nunca viaja sin cifrar por la red. Todo el
+        personal de Sigo App y de sus proveedores está sujeto a
+        <strong>acuerdos de confidencialidad</strong> y <strong>no está autorizado
+        a acceder al contenido de tus comunicaciones</strong>. El acceso a los
+        sistemas está restringido y registrado. Solo entregaríamos información
+        en los supuestos previstos en la <a href="#comparticion">sección 8</a>,
+        como un requerimiento válido de autoridad competente. Este cifrado
+        protege tus datos en nuestros servidores y en la red; no es cifrado de
+        extremo a extremo.
       </p>
     </div>
 
@@ -367,7 +367,7 @@
           <tr>
             <td>Asistente virtual «Täbu»</td>
             <td>El texto de tu consulta</td>
-            <td>Google (Gemini), vía nuestros servidores</td>
+            <td>Un proveedor de inteligencia artificial, vía nuestros servidores</td>
             <td>El historial se guarda en tu cuenta hasta que lo borres</td>
           </tr>
           <tr>
@@ -422,7 +422,7 @@
     <h2 id="proveedores">4. Proveedores y terceros</h2>
 
     <p>
-      Para prestar los Servicios recurrimos a los siguientes proveedores, que
+      Para prestar los Servicios recurrimos a las siguientes categorías de proveedores, que
       actúan como <strong>encargados del tratamiento</strong> y solo pueden
       tratar tus datos siguiendo nuestras instrucciones:
     </p>
@@ -431,21 +431,21 @@
       <table>
         <thead>
           <tr>
-            <th scope="col">Proveedor</th>
+            <th scope="col">Tipo de proveedor</th>
             <th scope="col">Función</th>
             <th scope="col">Datos a los que accede</th>
           </tr>
         </thead>
         <tbody>
-          <tr><td><strong>Google Firebase</strong></td><td>Notificaciones push, autenticación</td><td>Token de dispositivo, identificador de usuario</td></tr>
-          <tr><td><strong>Google (Gemini)</strong></td><td>Asistente virtual</td><td>Texto de las consultas al asistente</td></tr>
-          <tr><td><strong>Google (Speech-to-Text)</strong></td><td>Transcripción de voz</td><td>Audio que enviás a transcribir</td></tr>
-          <tr><td><strong>LiveKit</strong></td><td>Infraestructura de llamadas y videollamadas</td><td>Metadatos de señalización; <strong>no accede al contenido</strong>, que viaja cifrado en tránsito (WebRTC/DTLS-SRTP)</td></tr>
-          <tr><td><strong>Backblaze B2</strong></td><td>Almacenamiento de archivos multimedia</td><td>Archivos que enviás o publicás</td></tr>
-          <tr><td><strong>Twilio</strong></td><td>Envío de SMS de verificación</td><td>Número de teléfono</td></tr>
-          <tr><td><strong>Brevo</strong></td><td>Envío de correo transaccional</td><td>Dirección de correo</td></tr>
-          <tr><td><strong>Meta (Facebook Login)</strong></td><td>Inicio de sesión (opcional)</td><td>Identificador, nombre, correo y foto, si lo autorizás</td></tr>
-          <tr><td><strong>Proveedor de infraestructura en la nube</strong></td><td>Alojamiento de servidores y base de datos</td><td>Toda la información alojada, en forma cifrada</td></tr>
+          <tr><td><strong>Servicios de notificaciones y autenticación</strong></td><td>Notificaciones push, autenticación</td><td>Token de dispositivo, identificador de usuario</td></tr>
+          <tr><td><strong>Proveedores de inteligencia artificial</strong></td><td>Asistente virtual</td><td>Texto de las consultas al asistente</td></tr>
+          <tr><td><strong>Servicios de reconocimiento de voz</strong></td><td>Transcripción de voz</td><td>Audio que enviás a transcribir</td></tr>
+          <tr><td><strong>Infraestructura de comunicaciones en tiempo real</strong></td><td>Llamadas y videollamadas</td><td>Metadatos de señalización; <strong>no accede al contenido</strong>, que viaja cifrado en tránsito (WebRTC/DTLS-SRTP)</td></tr>
+          <tr><td><strong>Almacenamiento en la nube</strong></td><td>Almacenamiento de archivos multimedia</td><td>Archivos que enviás o publicás</td></tr>
+          <tr><td><strong>Servicios de mensajería SMS</strong></td><td>Envío de SMS de verificación</td><td>Número de teléfono</td></tr>
+          <tr><td><strong>Servicios de correo transaccional</strong></td><td>Envío de correos de verificación y avisos</td><td>Dirección de correo</td></tr>
+          <tr><td><strong>Proveedores de inicio de sesión (Google, Facebook)</strong></td><td>Inicio de sesión (opcional)</td><td>Identificador, nombre, correo y foto, si lo autorizás</td></tr>
+          <tr><td><strong>Infraestructura en la nube</strong></td><td>Alojamiento de servidores y base de datos</td><td>Toda la información alojada, en forma cifrada</td></tr>
         </tbody>
       </table>
     </div>

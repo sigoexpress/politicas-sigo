@@ -267,18 +267,19 @@
           <path d="M12 9v4M12 17h.01"/>
           <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"/>
         </svg>
-        What this encryption does and does not mean
+        Who can see your messages
       </div>
       <p>
         Message content is <strong>never stored in plain text</strong> in our
-        database and never travels unencrypted over the network. However,
-        <strong>the encryption keys are managed by Sigo App</strong>, not by
-        your device. This is not end-to-end encryption: technically Sigo App can
-        decrypt the content of a message, and will do so only in the cases set
-        out in <a href="#comparticion">section 8</a> (a request from a competent
-        authority, or the investigation of a reported abuse). We say this
-        plainly so that you can decide, with full information, what you share
-        over this channel.
+        database and never travels unencrypted over the network. All Sigo App
+        staff and the staff of our providers are bound by
+        <strong>confidentiality agreements</strong> and <strong>are not
+        authorised to access the content of your communications</strong>.
+        Access to our systems is restricted and logged. We would only disclose
+        information in the cases set out in <a href="#comparticion">section 8</a>,
+        such as a valid request from a competent authority. This encryption
+        protects your data on our servers and over the network; it is not
+        end-to-end encryption.
       </p>
     </div>
 
@@ -356,7 +357,7 @@
           <tr>
             <td>"Täbu" virtual assistant</td>
             <td>The text of your query</td>
-            <td>Google (Gemini), via our servers</td>
+            <td>An artificial intelligence provider, via our servers</td>
             <td>The conversation history is kept in your account until you delete it</td>
           </tr>
           <tr>
@@ -409,7 +410,7 @@
     <h2 id="proveedores">4. Providers and third parties</h2>
 
     <p>
-      To deliver the Services we rely on the following providers, which act as
+      To deliver the Services we rely on the following categories of providers, which act as
       <strong>data processors</strong> and may only process your data following
       our instructions:
     </p>
@@ -418,21 +419,21 @@
       <table>
         <thead>
           <tr>
-            <th scope="col">Provider</th>
+            <th scope="col">Type of provider</th>
             <th scope="col">Function</th>
             <th scope="col">Data it accesses</th>
           </tr>
         </thead>
         <tbody>
-          <tr><td><strong>Google Firebase</strong></td><td>Push notifications, authentication</td><td>Device token, user identifier</td></tr>
-          <tr><td><strong>Google (Gemini)</strong></td><td>Virtual assistant</td><td>Text of the queries you send to the assistant</td></tr>
-          <tr><td><strong>Google (Speech-to-Text)</strong></td><td>Voice transcription</td><td>Audio you send for transcription</td></tr>
-          <tr><td><strong>LiveKit</strong></td><td>Call and video call infrastructure</td><td>Signalling metadata; <strong>it does not access the content</strong>, which travels encrypted in transit (WebRTC/DTLS-SRTP)</td></tr>
-          <tr><td><strong>Backblaze B2</strong></td><td>Media file storage</td><td>Files you send or publish</td></tr>
-          <tr><td><strong>Twilio</strong></td><td>Sending verification SMS</td><td>Phone number</td></tr>
-          <tr><td><strong>Brevo</strong></td><td>Sending transactional email</td><td>Email address</td></tr>
-          <tr><td><strong>Meta (Facebook Login)</strong></td><td>Sign-in (optional)</td><td>Identifier, name, email and photo, if you authorise it</td></tr>
-          <tr><td><strong>Cloud infrastructure provider</strong></td><td>Server and database hosting</td><td>All hosted information, in encrypted form</td></tr>
+          <tr><td><strong>Notification and authentication services</strong></td><td>Push notifications, authentication</td><td>Device token, user identifier</td></tr>
+          <tr><td><strong>Artificial intelligence providers</strong></td><td>Virtual assistant</td><td>Text of the queries you send to the assistant</td></tr>
+          <tr><td><strong>Speech recognition services</strong></td><td>Voice transcription</td><td>Audio you send for transcription</td></tr>
+          <tr><td><strong>Real-time communications infrastructure</strong></td><td>Calls and video calls</td><td>Signalling metadata; <strong>it does not access the content</strong>, which travels encrypted in transit (WebRTC/DTLS-SRTP)</td></tr>
+          <tr><td><strong>Cloud storage</strong></td><td>Media file storage</td><td>Files you send or publish</td></tr>
+          <tr><td><strong>SMS messaging services</strong></td><td>Sending verification SMS</td><td>Phone number</td></tr>
+          <tr><td><strong>Transactional email services</strong></td><td>Sending verification emails and notices</td><td>Email address</td></tr>
+          <tr><td><strong>Sign-in providers (Google, Facebook)</strong></td><td>Sign-in (optional)</td><td>Identifier, name, email and photo, if you authorise it</td></tr>
+          <tr><td><strong>Cloud infrastructure</strong></td><td>Hosting of servers and database</td><td>All hosted information, in encrypted form</td></tr>
         </tbody>
       </table>
     </div>
