@@ -134,7 +134,7 @@
     <ul>
       <li>We collect only the data needed to run a secure, working communication platform.</li>
       <li><strong>We do not sell your personal data.</strong> We do not share it with third parties for advertising purposes or to build commercial profiles.</li>
-      <li><strong>We do not use the content of your messages, calls or emails to train artificial intelligence models</strong>, neither our own nor third parties'.</li>
+      <li><strong>We do not use the content of your messages or calls to train artificial intelligence models</strong>, neither our own nor third parties'.</li>
       <li>We encrypt the content of your communications both in transit and at rest.</li>
       <li>When a feature can run on your device instead of on our servers, we run it on your device.</li>
     </ul>
@@ -168,7 +168,7 @@
             <td><strong>Performance of the contract</strong> (the Terms and Conditions)</td>
           </tr>
           <tr>
-            <td>Access to your location, camera, microphone, gallery and external email accounts</td>
+            <td>Access to your location, camera, microphone and gallery</td>
             <td><strong>Consent</strong>, given permission by permission and revocable at any time</td>
           </tr>
           <tr>
@@ -328,51 +328,7 @@
       <li><strong>Biometrics (fingerprint or face)</strong>: if you turn on biometric lock, the verification is performed entirely by your device's operating system. <strong>Sigo App never receives, sees or stores your biometric data</strong>; it only receives a "verification successful" confirmation.</li>
     </ul>
 
-    <h3 id="datos-correo">3.8 Integration with external email accounts</h3>
-
-    <p>
-      Sigo App lets you <strong>optionally</strong> connect a
-      <strong>Gmail (Google)</strong> or <strong>Outlook (Microsoft)</strong>
-      account to read and send email from within the app.
-    </p>
-
-    <p>If you turn this feature on and give your consent on the provider's screen:</p>
-
-    <ul>
-      <li><strong>Permissions we request:</strong> reading your messages (<code>gmail.readonly</code> or the Microsoft Graph equivalent) and sending messages on your behalf (<code>gmail.send</code> or equivalent).</li>
-      <li><strong>What we store on our servers:</strong> the message identifier, thread, sender, recipients (including CC and BCC), subject, date, read status, folder, and the message body, so that we can show you your inbox inside Sigo without depending on a permanent connection to the provider.</li>
-      <li><strong>Access tokens:</strong> OAuth access and refresh tokens are stored encrypted with AES-256 using a random initialisation vector.</li>
-      <li><strong>What we use it for:</strong> solely to provide the email feature inside Sigo App — showing, searching, flagging, organising and sending your mail.</li>
-      <li><strong>What we do NOT use it for:</strong> we do not analyse the content of your email for advertising, we do not build profiles from it, <strong>we do not use it to train artificial intelligence models</strong>, and we do not share it with third parties.</li>
-    </ul>
-
-    <div class="callout">
-      <div class="callout__title">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/>
-        </svg>
-        Compliance with the Google API Services User Data Policy
-      </div>
-      <p>
-        Sigo App's use and transfer of information received from Google APIs
-        adheres to the
-        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google
-        API Services User Data Policy</a>, including the
-        <strong>Limited Use requirements</strong>.
-      </p>
-    </div>
-
-    <p>
-      You can <strong>disconnect your email account at any time</strong> from
-      the Sigo App mail inbox, using the "Disconnect" button. When you do, we delete the tokens and the
-      synchronised email from our servers. You can also revoke access directly
-      at
-      <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">myaccount.google.com/permissions</a>
-      or in the Microsoft account portal.
-    </p>
-
-    <h3 id="datos-ia">3.9 Artificial intelligence features</h3>
+    <h3 id="datos-ia">3.8 Artificial intelligence features</h3>
 
     <p>All of them are <strong>optional</strong> and are turned on by an explicit action of yours.</p>
 
@@ -424,7 +380,7 @@
       train their models.
     </p>
 
-    <h3 id="datos-empresa">3.10 Business channels</h3>
+    <h3 id="datos-empresa">3.9 Business channels</h3>
     <p>
       If you create a business channel, we also process the commercial
       information you publish: channel identity, product catalogue, posts,
@@ -433,7 +389,7 @@
       channel statistics.
     </p>
 
-    <h3 id="datos-tecnicos">3.11 Technical and usage data</h3>
+    <h3 id="datos-tecnicos">3.10 Technical and usage data</h3>
     <ul>
       <li>IP address</li>
       <li>Device model, operating system and app version</li>
@@ -442,7 +398,7 @@
       <li>Connection metadata needed to keep real-time sessions alive</li>
     </ul>
 
-    <h3 id="datos-no">3.12 Data we do NOT collect</h3>
+    <h3 id="datos-no">3.11 Data we do NOT collect</h3>
     <p>
       To be clear, Sigo App does <strong>not</strong> collect: your phone's
       contact list, the list of apps installed on your device, your web browsing
@@ -471,8 +427,6 @@
           <tr><td><strong>Google Firebase</strong></td><td>Push notifications, authentication</td><td>Device token, user identifier</td></tr>
           <tr><td><strong>Google (Gemini)</strong></td><td>Virtual assistant</td><td>Text of the queries you send to the assistant</td></tr>
           <tr><td><strong>Google (Speech-to-Text)</strong></td><td>Voice transcription</td><td>Audio you send for transcription</td></tr>
-          <tr><td><strong>Google (Gmail API)</strong></td><td>Email integration (optional)</td><td>Email from the account you connect</td></tr>
-          <tr><td><strong>Microsoft (Graph API)</strong></td><td>Outlook email integration (optional)</td><td>Email from the account you connect</td></tr>
           <tr><td><strong>LiveKit</strong></td><td>Call and video call infrastructure</td><td>Signalling metadata; <strong>it does not access the content</strong>, which travels encrypted in transit (WebRTC/DTLS-SRTP)</td></tr>
           <tr><td><strong>Backblaze B2</strong></td><td>Media file storage</td><td>Files you send or publish</td></tr>
           <tr><td><strong>Twilio</strong></td><td>Sending verification SMS</td><td>Phone number</td></tr>
@@ -505,7 +459,7 @@
     <h2 id="seguridad">6. How we protect your data</h2>
     <ul>
       <li><strong>Encryption in transit:</strong> all traffic between the app and our servers travels over TLS. The app does not accept unencrypted connections.</li>
-      <li><strong>Encryption at rest:</strong> message content and email account tokens are stored encrypted with AES-256.</li>
+      <li><strong>Encryption at rest:</strong> message content is stored encrypted with AES-256.</li>
       <li><strong>Encryption in transit (WebRTC/DTLS-SRTP)</strong> on voice calls, video calls and Walkie-Talkie: audio and video travel encrypted at all times.</li>
       <li><strong>Passwords</strong> stored hashed and salted; never in reversible form.</li>
       <li><strong>On your device:</strong> session tokens and credentials are stored encrypted through the operating system's keystore, and are excluded from cloud backups.</li>
@@ -531,7 +485,6 @@
           <tr><td>Messages with scheduled deletion</td><td>Until the date you set; deleted automatically</td></tr>
           <tr><td>Live location records</td><td>Until the location session expires; deleted automatically</td></tr>
           <tr><td>Call metadata</td><td>12 months</td></tr>
-          <tr><td>Synchronised email from external accounts</td><td>While the email account is connected; deleted when you disconnect it</td></tr>
           <tr><td>Conversations with the AI assistant</td><td>Until you delete them</td></tr>
           <tr><td>Technical and security logs</td><td>12 months</td></tr>
           <tr><td>Data required by legal or tax obligation</td><td>The period required by applicable law</td></tr>
@@ -609,8 +562,7 @@
       <strong>Immediately.</strong> Your account is deactivated. We close all
       your sessions, you stop receiving notifications, and you can no longer sign
       in — not with a password, not with your fingerprint, and not with Google
-      or Facebook. We also disconnect any external email accounts you had
-      linked and stop synchronising your inbox.
+      or Facebook.
     </p>
 
     <p>
@@ -648,22 +600,22 @@
             <td>The messages and files you sent to other people, which remain in those recipients' conversations</td>
           </tr>
           <tr>
-            <td>Linked email accounts, synchronised email and their access tokens</td>
+            <td>Your contact list within Sigo</td>
             <td>Your identity document number</td>
             <td>Call and Walkie-Talkie history, with its metadata (participants, date, duration), subject to the general 12-month period in <a href="#retencion">section 7</a></td>
           </tr>
           <tr>
-            <td>Your contact list within Sigo</td>
+            <td>Your profile picture, including the copy held in cloud storage</td>
             <td>Your username, email address and phone number</td>
             <td>Data we must retain by legal obligation</td>
           </tr>
           <tr>
-            <td>Your profile picture, including the copy held in cloud storage</td>
+            <td>Your active sessions, pending verification codes and your device's notification identifier</td>
             <td>Your postal address and date of birth</td>
             <td>&mdash;</td>
           </tr>
           <tr>
-            <td>Your active sessions, pending verification codes and your device's notification identifier</td>
+            <td>&mdash;</td>
             <td>Your password, your Google and Facebook identifiers, and your QR code</td>
             <td>&mdash;</td>
           </tr>
@@ -690,17 +642,6 @@
     </div>
 
     <p>
-      <strong>Microsoft email accounts.</strong> When we disconnect a linked
-      account we delete the access tokens from our servers and can no longer read
-      your mail. For Google, we also revoke the permission automatically.
-      Microsoft does not offer an equivalent way to do this from our side, so if
-      you linked an Outlook account we recommend withdrawing the permission
-      yourself from
-      <a href="https://account.microsoft.com/privacy" target="_blank" rel="noopener noreferrer">your
-      Microsoft account privacy settings</a>.
-    </p>
-
-    <p>
       <strong>Backups.</strong> After the final deletion, data may persist for up
       to <strong>30 additional days</strong> in encrypted backups before being
       overwritten.
@@ -721,7 +662,6 @@
         </thead>
         <tbody>
           <tr><td>Revoke a permission (location, camera, microphone, notifications)</td><td>Operating system settings → Apps → Sigo App → Permissions</td></tr>
-          <tr><td>Disconnect your email account</td><td>Sigo App → Mail → "Disconnect" button</td></tr>
           <tr><td>Clear the AI assistant history</td><td>Sigo App → Täbu → conversation list → delete</td></tr>
           <tr><td>Download your data</td><td>Write to us at <a href="mailto:soportsigo@gmail.com">soportsigo@gmail.com</a></td></tr>
           <tr><td>Delete your account</td><td>Sigo App → <em>Discover</em> → <em>Me</em> → <em>Delete account</em>, or the <a href="delete-account.html">web page</a></td></tr>
