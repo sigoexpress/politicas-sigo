@@ -73,7 +73,7 @@
       This document explains what personal data we process when you use Sigo App, why we need it, how we protect it, and what you can do to control it. It is written to be understood, not signed blind.
     </p>
     <ul class="hero__meta">
-      <li>Effective from <strong>20 September 2026</strong></li>
+      <li>Effective from <strong>3 December 2026</strong></li>
       <li>Applies to: <strong>Sigo App for Android</strong></li>
     </ul>
   </div>
@@ -142,12 +142,14 @@
     <h3 id="edad">1.2 Minimum age</h3>
 
     <p>
-      Sigo App is intended exclusively for people aged <strong>16 or over</strong>.
-      This requirement applies to all accounts, including business accounts.
-      This check is based on the date of birth you declare when registering:
-      we do not currently carry out independent age verification. We
-      do not knowingly collect data from anyone under 16. If we detect, or are
-      notified, that an account belongs to someone under 16, we will suspend it
+      Sigo App is intended exclusively for people aged <strong>16 or over</strong>
+      (<strong>18</strong> in Brazil and India). This requirement applies to all
+      accounts, including business accounts. When you sign up, we check your
+      age against the date of birth you declare and, when Google Play makes it
+      available, against its age verification service: if you do not meet the
+      minimum age, you cannot create the account. We do not store the result
+      of that check. We do not accept users below that age. If we
+      are notified that an account belongs to one of them, we will suspend it
       and delete its data. If you are a parent or guardian and believe a minor
       in your care has given us data, write to us at the address in
       <a href="#contacto">section 16</a>.
@@ -206,6 +208,7 @@
       <li>Country of residence</li>
       <li>Phone number and/or email address</li>
       <li>Password (stored only as a salted <em>hash</em>; never in readable form)</li>
+      <li>Profile photo and gender, if you sign up with email or phone</li>
     </ul>
 
     <div class="callout">
@@ -227,8 +230,6 @@
 
     <h4>Optional</h4>
     <ul>
-      <li>Profile photo</li>
-      <li>Gender</li>
       <li>Postal address</li>
       <li>Bio and website</li>
       <li>Company details (legal name, address, phone, website), if you open a business account</li>
@@ -275,7 +276,11 @@
         rest</strong> (AES-256) on our servers: they are never stored in plain
         text. All Sigo App staff and the staff of our providers are bound by
         <strong>confidentiality agreements</strong> and <strong>are not
-        authorised to access the content of your communications</strong>.
+        authorised to access the content of your communications</strong>. Only
+        in exceptional and serious cases (a valid court order or a serious
+        report that requires us to review it), and always after a prior legal
+        assessment, could the strictly necessary content be accessed
+        (see <a href="#comparticion">section 8</a>).
       </p>
     </div>
 
@@ -288,6 +293,11 @@
       <strong>We do not record or store the content of calls.</strong> We keep
       only metadata: participants, date, time, duration and status (answered,
       missed, declined).
+    </p>
+    <p>
+      If you turn on <strong>Walkie-Talkie translation</strong>, the audio is
+      sent to our transcription service, which returns only the text and
+      deletes the audio immediately: it is not recorded or stored.
     </p>
 
     <h4>Messages with scheduled deletion</h4>
@@ -305,15 +315,18 @@
     </p>
     <p>
       <strong>Shake-to-discover.</strong> It uses your device's accelerometer to
-      detect the shaking gesture and, at that moment, look for other users
-      making the same gesture. It does not use your geographic location and only
-      runs while that screen is open.
+      detect the shaking gesture and, at that moment, look for other nearby
+      users making the same gesture. To pair you, it sends your location at
+      that moment to our servers, which use it only for that momentary pairing
+      and do not save it to your account. Once paired, both users are added as
+      contacts. It only runs while that screen is open.
     </p>
 
     <h3 id="datos-ubicacion">3.6 Location</h3>
     <p>We access your location only when you authorise it and turn on a feature that needs it:</p>
     <ul>
       <li><strong>Send a one-off location</strong> in a chat: a single coordinate is transmitted at that moment.</li>
+      <li><strong>Shake-to-discover</strong>: your location at that moment is sent only to pair you with nearby users (see <a href="#datos-contactos">section 3.5</a>).</li>
       <li><strong>Live location</strong>: while it is on, the app keeps a foreground service running (you will see a persistent notification) and periodically sends your coordinates to our servers to relay them to the chat participants you chose. You can stop it at any time; it also expires automatically when the period you set runs out, and an automated process then deletes the associated location records.</li>
     </ul>
     <p>You can revoke the location permission in your operating system settings at any time.</p>
@@ -322,7 +335,7 @@
     <ul>
       <li><strong>Camera and microphone</strong>: to take photos and videos, record voice notes, make calls and scan QR codes.</li>
       <li><strong>Gallery and files</strong>: to attach content you select. We only access the files you choose.</li>
-      <li><strong>Biometrics (fingerprint or face)</strong>: if you turn on biometric lock, the verification is performed entirely by your device's operating system. <strong>Sigo App never receives, sees or stores your biometric data</strong>; it only receives a "verification successful" confirmation.</li>
+      <li><strong>Biometrics (fingerprint or face)</strong>: if you turn on biometric lock, the verification is performed entirely by your device's operating system. <strong>Sigo App never receives, sees or stores your biometric data</strong>; it only receives a "verification successful" confirmation. If you turn on fingerprint sign-in, we register your device (identifier, device name, platform and a public key generated on it) so we can recognise it.</li>
     </ul>
 
     <h3 id="datos-ia">3.8 Artificial intelligence features</h3>
@@ -357,10 +370,10 @@
             <td>The conversation history is kept in your account until you delete it</td>
           </tr>
           <tr>
-            <td>Transcription of voice notes and calls</td>
+            <td>Transcription of voice notes and Walkie-Talkie translation</td>
             <td>The audio file</td>
             <td>Our transcription service and/or a speech recognition provider</td>
-            <td>The audio is discarded after transcription; the resulting text is treated as a message</td>
+            <td>The audio is deleted immediately after transcription; only the text is returned</td>
           </tr>
           <tr>
             <td>Translation of long messages</td>

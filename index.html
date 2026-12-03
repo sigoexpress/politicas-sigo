@@ -76,7 +76,7 @@
       ciegas.
     </p>
     <ul class="hero__meta">
-<li>Vigente a partir del <strong>20 de septiembre de 2026</strong></li>
+<li>Vigente a partir del <strong>3 de diciembre de 2026</strong></li>
   <li>Aplica a: <strong>Sigo App para Android</strong></li>
     </ul>
   </div>
@@ -147,13 +147,15 @@
 
     <p>
       Sigo App está dirigida exclusivamente a personas de <strong>16 años o
-      más</strong>. Este requisito se aplica a todas las cuentas, incluidas las
-      cuentas empresariales. Esta comprobación se basa en la fecha de
-      nacimiento que nos declarás al registrarte: hoy no realizamos una
-      verificación de edad independiente. No recopilamos conscientemente datos
-      de menores de 16 años. Si detectamos o se nos notifica que una cuenta
-      pertenece a un
-      menor de 16 años, la suspenderemos y eliminaremos sus datos.
+      más</strong> (<strong>18 años</strong> en Brasil y la India). Este
+      requisito se aplica a todas las cuentas, incluidas las cuentas
+      empresariales. Al registrarte comprobamos tu edad con la fecha de
+      nacimiento que declarás y, cuando Google Play lo tiene disponible, con
+      su servicio de verificación de edad: si no alcanzás la edad mínima, no
+      podés crear la cuenta. No guardamos el resultado de esa verificación.
+      No admitimos usuarios por debajo de esa edad. Si se nos
+      notifica que una cuenta pertenece a uno de ellos, la suspenderemos y
+      eliminaremos sus datos.
       Si sos madre, padre o tutor y creés que un menor a tu cargo nos facilitó
       datos, escribinos a la dirección de la <a href="#contacto">sección 16</a>.
     </p>
@@ -213,6 +215,7 @@
       <li>País de residencia</li>
       <li>Número de teléfono y/o dirección de correo electrónico</li>
       <li>Contraseña (guardada únicamente como <em>hash</em> con sal; nunca en texto legible)</li>
+      <li>Fotografía de perfil y género, si te registrás con correo o teléfono</li>
     </ul>
 
     <div class="callout">
@@ -234,8 +237,6 @@
 
     <h4>Opcionales</h4>
     <ul>
-      <li>Fotografía de perfil</li>
-      <li>Género</li>
       <li>Dirección postal</li>
       <li>Biografía y sitio web</li>
       <li>Datos de empresa (razón social, dirección, teléfono, sitio web), si abrís una cuenta empresarial</li>
@@ -283,7 +284,11 @@
         (AES-256) en nuestros servidores: nunca se guardan en texto plano. Todo
         el personal de Sigo App y de sus proveedores está sujeto a
         <strong>acuerdos de confidencialidad</strong> y <strong>no está autorizado
-        a acceder al contenido de tus comunicaciones</strong>.
+        a acceder al contenido de tus comunicaciones</strong>. Solo en casos
+        excepcionales y graves (un requerimiento judicial válido o una denuncia
+        grave que nos obligue a revisarla) y siempre tras una evaluación legal
+        previa, podría accederse al contenido estrictamente necesario
+        (ver <a href="#comparticion">sección 8</a>).
       </p>
     </div>
 
@@ -296,6 +301,11 @@
       <strong>No grabamos ni almacenamos el contenido de las llamadas.</strong>
       Conservamos únicamente metadatos: participantes, fecha, hora, duración y
       estado (contestada, perdida, rechazada).
+    </p>
+    <p>
+      Si activás la <strong>traducción en el Walkie-Talkie</strong>, el audio
+      se envía a nuestro servicio de transcripción, que devuelve solo el texto
+      y borra el audio de inmediato: no se graba ni se almacena.
     </p>
 
     <h4>Mensajes con eliminación programada</h4>
@@ -315,15 +325,19 @@
     <p>
       <strong>Función de descubrimiento por agitado («Shake»).</strong> Utiliza
       el acelerómetro de tu dispositivo para detectar el gesto de agitar y
-      buscar, en ese instante, otros usuarios que estén haciendo el mismo
-      gesto. No utiliza tu ubicación geográfica y solo se activa mientras la
-      pantalla correspondiente está abierta.
+      buscar, en ese instante, otros usuarios cercanos que estén haciendo el
+      mismo gesto. Para emparejarlos, envía tu ubicación de ese momento a
+      nuestros servidores, que la usan solo para el emparejamiento
+      momentáneo y no la guardan en tu cuenta. Al emparejarse, ambos usuarios
+      quedan agregados como contactos. Solo se activa mientras la pantalla
+      correspondiente está abierta.
     </p>
 
     <h3 id="datos-ubicacion">3.6 Ubicación</h3>
     <p>Solo accedemos a tu ubicación cuando la autorizás y activás una función que la requiere:</p>
     <ul>
       <li><strong>Enviar ubicación puntual</strong> en un chat: se transmite una única coordenada en ese momento.</li>
+      <li><strong>Descubrimiento por agitado</strong>: se envía tu ubicación de ese momento solo para emparejarte con usuarios cercanos (ver <a href="#datos-contactos">sección 3.5</a>).</li>
       <li><strong>Ubicación en tiempo real</strong>: mientras esté activa, la aplicación mantiene un servicio en primer plano (vas a ver una notificación permanente) y envía periódicamente tus coordenadas a nuestros servidores para retransmitirlas a los participantes del chat que elegiste. Podés detenerla en cualquier momento; además, expira automáticamente al vencer el plazo que fijaste, y un proceso automático elimina entonces los registros de ubicación asociados.</li>
     </ul>
     <p>Podés revocar el permiso de ubicación en los ajustes de tu sistema operativo en cualquier momento.</p>
@@ -332,7 +346,7 @@
     <ul>
       <li><strong>Cámara y micrófono</strong>: para tomar fotos y vídeos, grabar notas de voz, hacer llamadas y escanear códigos QR.</li>
       <li><strong>Galería y archivos</strong>: para adjuntar contenido que vos seleccionás. Solo accedemos a los archivos que elegís.</li>
-      <li><strong>Biometría (huella dactilar o rostro)</strong>: si activás el bloqueo biométrico, la verificación la realiza íntegramente el sistema operativo de tu dispositivo. <strong>Sigo App nunca recibe, ve ni almacena tus datos biométricos</strong>; únicamente recibe una confirmación de «verificación correcta».</li>
+      <li><strong>Biometría (huella dactilar o rostro)</strong>: si activás el bloqueo biométrico, la verificación la realiza íntegramente el sistema operativo de tu dispositivo. <strong>Sigo App nunca recibe, ve ni almacena tus datos biométricos</strong>; únicamente recibe una confirmación de «verificación correcta». Si activás el inicio de sesión con huella, registramos tu dispositivo (identificador, nombre del dispositivo, plataforma y una clave pública generada en él) para reconocerlo.</li>
     </ul>
 
     <h3 id="datos-ia">3.8 Funciones de inteligencia artificial</h3>
@@ -367,10 +381,10 @@
             <td>El historial se guarda en tu cuenta hasta que lo borres</td>
           </tr>
           <tr>
-            <td>Transcripción de notas de voz y llamadas</td>
+            <td>Transcripción de notas de voz y traducción en el Walkie-Talkie</td>
             <td>El archivo de audio</td>
             <td>Nuestro servicio de transcripción y/o un proveedor de reconocimiento de voz</td>
-            <td>El audio se descarta tras la transcripción; el texto se trata como un mensaje</td>
+            <td>El audio se borra de inmediato tras la transcripción; solo se devuelve el texto</td>
           </tr>
           <tr>
             <td>Traducción de mensajes largos</td>

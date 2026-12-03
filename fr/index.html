@@ -73,7 +73,7 @@
       Ce document explique quelles données personnelles nous traitons lorsque vous utilisez Sigo App, pourquoi nous en avons besoin, comment nous les protégeons et ce que vous pouvez faire pour les contrôler. Il est écrit pour être compris, pas pour être signé les yeux fermés.
     </p>
     <ul class="hero__meta">
-      <li>En vigueur depuis le <strong>20 septembre 2026</strong></li>
+      <li>En vigueur depuis le <strong>3 décembre 2026</strong></li>
       <li>S'applique à : <strong>Sigo App pour Android</strong></li>
     </ul>
   </div>
@@ -145,14 +145,15 @@
 
     <p>
       Sigo App s'adresse exclusivement aux personnes âgées de <strong>16 ans ou
-      plus</strong>. Cette exigence s'applique à tous les comptes, y compris les
-      comptes professionnels. Cette vérification repose sur la date de
-      naissance que vous déclarez lors de l'inscription : nous ne réalisons pas
-      aujourd'hui de vérification d'âge indépendante. Nous ne collectons pas
-      sciemment les données de personnes de moins de 16 ans. Si nous détectons,
-      ou si l'on nous signale,
-      qu'un compte appartient à une personne de moins de 16 ans, nous le
-      suspendons et supprimons ses données. Si vous êtes parent ou tuteur et que
+      plus</strong> (<strong>18 ans</strong> au Brésil et en Inde). Cette
+      exigence s'applique à tous les comptes, y compris les comptes
+      professionnels. Lors de l'inscription, nous vérifions votre âge à partir
+      de la date de naissance que vous déclarez et, lorsque Google Play la
+      met à disposition, au moyen de son service de vérification d'âge : si
+      vous n'avez pas l'âge minimum, vous ne pouvez pas créer de compte. Nous
+      ne conservons pas le résultat de cette vérification. Nous n'acceptons pas
+      d'utilisateurs n'ayant pas cet âge. Si l'on nous signale qu'un compte
+      appartient à l'un d'eux, nous le suspendons et supprimons ses données. Si vous êtes parent ou tuteur et que
       vous pensez qu'un mineur dont vous avez la charge nous a fourni des
       données, écrivez-nous à l'adresse indiquée à la
       <a href="#contacto">section 16</a>.
@@ -211,6 +212,7 @@
       <li>Pays de résidence</li>
       <li>Numéro de téléphone et/ou adresse e-mail</li>
       <li>Mot de passe (stocké uniquement sous forme de <em>hash</em> avec sel ; jamais en clair)</li>
+      <li>Photo de profil et genre, si vous vous inscrivez par e-mail ou téléphone</li>
     </ul>
 
     <div class="callout">
@@ -233,8 +235,6 @@
 
     <h4>Facultatives</h4>
     <ul>
-      <li>Photo de profil</li>
-      <li>Genre</li>
       <li>Adresse postale</li>
       <li>Biographie et site web</li>
       <li>Données d'entreprise (dénomination sociale, adresse, téléphone, site web), si vous ouvrez un compte professionnel</li>
@@ -284,7 +284,11 @@
         clair. L'ensemble du personnel de Sigo App et de ses prestataires est
         soumis à des <strong>accords de confidentialité</strong> et
         <strong>n'est pas autorisé à accéder au contenu de vos
-        communications</strong>.
+        communications</strong>. Ce n'est que dans des cas exceptionnels et
+        graves (une décision judiciaire valable ou un signalement grave qui nous
+        oblige à l'examiner), et toujours après une évaluation juridique
+        préalable, que le contenu strictement nécessaire pourrait être consulté
+        (voir la <a href="#comparticion">section 8</a>).
       </p>
     </div>
 
@@ -297,6 +301,12 @@
       <strong>Nous n'enregistrons ni ne stockons le contenu des appels.</strong>
       Nous ne conservons que des métadonnées : participants, date, heure, durée
       et statut (répondu, manqué, refusé).
+    </p>
+    <p>
+      Si vous activez la <strong>traduction dans le Talkie-walkie</strong>,
+      l'audio est envoyé à notre service de transcription, qui renvoie
+      uniquement le texte et supprime l'audio immédiatement : il n'est ni
+      enregistré ni stocké.
     </p>
 
     <h4>Messages à suppression programmée</h4>
@@ -316,15 +326,19 @@
     <p>
       <strong>Découverte par secousse (« Shake »).</strong> Elle utilise
       l'accéléromètre de votre appareil pour détecter le geste de secousse et
-      chercher, à cet instant, d'autres utilisateurs effectuant le même geste.
-      Elle n'utilise pas votre localisation géographique et ne s'active que
-      lorsque l'écran correspondant est ouvert.
+      chercher, à cet instant, d'autres utilisateurs proches effectuant le même
+      geste. Pour vous associer, elle envoie votre position à ce moment-là à
+      nos serveurs, qui l'utilisent uniquement pour cette association
+      momentanée et ne l'enregistrent pas dans votre compte. Une fois
+      associés, les deux utilisateurs sont ajoutés comme contacts. Elle ne
+      s'active que lorsque l'écran correspondant est ouvert.
     </p>
 
     <h3 id="datos-ubicacion">3.6 Localisation</h3>
     <p>Nous n'accédons à votre localisation que lorsque vous l'autorisez et activez une fonction qui l'exige :</p>
     <ul>
       <li><strong>Envoyer une localisation ponctuelle</strong> dans une conversation : une seule coordonnée est transmise à ce moment-là.</li>
+      <li><strong>Découverte par secousse</strong> : votre position à ce moment-là est envoyée uniquement pour vous associer à des utilisateurs proches (voir la <a href="#datos-contactos">section 3.5</a>).</li>
       <li><strong>Localisation en temps réel</strong> : tant qu'elle est active, l'application maintient un service au premier plan (vous verrez une notification permanente) et envoie périodiquement vos coordonnées à nos serveurs pour les retransmettre aux participants de la conversation que vous avez choisis. Vous pouvez l'arrêter à tout moment ; elle expire également automatiquement à la fin du délai que vous avez fixé, et un processus automatique supprime alors les enregistrements de localisation associés.</li>
     </ul>
     <p>Vous pouvez révoquer l'autorisation de localisation dans les paramètres de votre système d'exploitation à tout moment.</p>
@@ -333,7 +347,7 @@
     <ul>
       <li><strong>Caméra et microphone</strong> : pour prendre des photos et des vidéos, enregistrer des notes vocales, passer des appels et scanner des codes QR.</li>
       <li><strong>Galerie et fichiers</strong> : pour joindre le contenu que vous sélectionnez. Nous n'accédons qu'aux fichiers que vous choisissez.</li>
-      <li><strong>Biométrie (empreinte digitale ou visage)</strong> : si vous activez le verrouillage biométrique, la vérification est entièrement réalisée par le système d'exploitation de votre appareil. <strong>Sigo App ne reçoit, ne voit ni ne stocke jamais vos données biométriques</strong> ; elle reçoit uniquement une confirmation de « vérification réussie ».</li>
+      <li><strong>Biométrie (empreinte digitale ou visage)</strong> : si vous activez le verrouillage biométrique, la vérification est entièrement réalisée par le système d'exploitation de votre appareil. <strong>Sigo App ne reçoit, ne voit ni ne stocke jamais vos données biométriques</strong> ; elle reçoit uniquement une confirmation de « vérification réussie ». Si vous activez la connexion par empreinte digitale, nous enregistrons votre appareil (identifiant, nom de l'appareil, plateforme et une clé publique générée sur celui-ci) afin de le reconnaître.</li>
     </ul>
 
     <h3 id="datos-ia">3.8 Fonctions d'intelligence artificielle</h3>
@@ -368,10 +382,10 @@
             <td>L'historique est conservé dans votre compte jusqu'à ce que vous l'effaciez</td>
           </tr>
           <tr>
-            <td>Transcription de notes vocales et d'appels</td>
+            <td>Transcription de notes vocales et traduction dans le Talkie-walkie</td>
             <td>Le fichier audio</td>
             <td>Notre service de transcription et/ou un prestataire de reconnaissance vocale</td>
-            <td>L'audio est supprimé après la transcription ; le texte obtenu est traité comme un message</td>
+            <td>L'audio est supprimé immédiatement après la transcription ; seul le texte est renvoyé</td>
           </tr>
           <tr>
             <td>Traduction de messages longs</td>
